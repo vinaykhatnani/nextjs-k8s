@@ -8,7 +8,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE_NAME: ghcr.io/${{ github.repository_owner }}/${{ github.event.repository.name }}
+  IMAGE_NAME: ghcr.io/${{ github.vinaykhatnani }}/${{ github.event.vinaykhatnani.repository }}
 
 jobs:
   build-and-push:

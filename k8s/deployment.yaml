@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: nextjs
-          image: ghcr.io/YOUR_GITHUB_USERNAME/nextjs-k8s:latest
+          image: ghcr.io/vinaykhatnani/nextjs-k8s:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
